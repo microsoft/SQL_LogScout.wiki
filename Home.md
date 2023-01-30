@@ -1,3 +1,3 @@
-# Welcome to the SQL_LogScout wiki!
+## Welcome to the SQL_LogScout wiki!
 
 * [[How-To Videos]]

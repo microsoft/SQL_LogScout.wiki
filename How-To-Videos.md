@@ -1,4 +1,4 @@
-## YouTube Chanel
+## YouTube Channel
 https://www.youtube.com/@sqllogscout
 
 ## Videos:
